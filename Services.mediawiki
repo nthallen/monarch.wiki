@@ -4,11 +4,13 @@
 |-
 | memo                   ||      -    || memo_socket  || memo_client    || memo.cc      || msg.cc
 |-
-|rowspan="2"| cmd        ||   server  || Cmd_receiver || Cmd_writer     || ci_server.cc || cmd_writer.cc
+|rowspan="2"| cmd        ||   server  || Cmd_receiver || Cmd_writer     || cmd_server.cc || cmd_writer.cc
 |-
-|                          ''driver'' || Cmd_turf     || DAS_IO::Client || ci_server.cc || driver
+|                          ''driver'' || Cmd_turf     || DAS_IO::Client || cmd_server.cc || driver
 |-
-|             TM_gen     || cmd     
+|rowspan="2"| TM_gen     || cmd       || tm_gen_cmd   || DAS_IO::Client || 
+|-
+|                           data/''datum'' ||
 |-
 |rowspan="3"| TM_bfr     || input
 |-
