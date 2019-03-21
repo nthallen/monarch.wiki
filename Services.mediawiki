@@ -1,6 +1,6 @@
 {|
 |+ Services Summary
-! Service !! Subservice !! Server Class !! Client Class !! Server Impl. !! Client Impl.
+! Svc !! Subservice !! Server Class !! Client Class !! Server Impl. !! Client Impl.
 |-
 | memo                   ||      -    || memo_socket  || memo_client    || memo.cc      || msg.cc
 |-
