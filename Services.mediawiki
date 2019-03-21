@@ -8,9 +8,9 @@
 |-
 |                          ''driver'' || Cmd_turf     || DAS_IO::Client || cmd_server.cc || driver
 |-
-|rowspan="2"| TM_gen     || cmd       || tm_gen_cmd   || DAS_IO::Client || 
+|rowspan="2"| TM_gen     || cmd       || tm_gen_cmd   || cmdif_wr_clt   || tm_gen_cmd.cc || cmd_server.cc
 |-
-|                           data/''datum'' ||
+|                           data/''datum'' || TM_data_rcvr || TM_data_sndr || tm_data_rcvr.cc || tm_data_sndr.cc
 |-
 |rowspan="3"| TM_bfr     || input
 |-
