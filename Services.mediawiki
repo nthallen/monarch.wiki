@@ -1,0 +1,18 @@
+{|
+|+ Services Summary
+! Service !! Subservice !! Server Class !! Client Class !! Server<br>Implementation !! Client<br>Implementation
+|-
+| memo                   ||      -    || memo_socket  || memo_client    || memo.cc      || msg.cc
+|-
+|rowspan="2"| cmd        ||   server  || Cmd_receiver || Cmd_writer     || ci_server.cc || cmd_writer.cc
+|-
+|                          ''driver'' || Cmd_turf     || DAS_IO::Client || ci_server.cc || driver
+|-
+|             TM_gen     || cmd     
+|-
+|rowspan="3"| TM_bfr     || input
+|-
+|                           optimized
+|-
+|                           fast
+|}
