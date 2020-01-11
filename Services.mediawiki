@@ -8,7 +8,7 @@
 |-
 |                          ''driver'' || Cmd_turf     || DAS_IO::Client || cmd_server.cc || driver
 |-
-|rowspan="2"| tm_gen     || cmd       || tm_gen_cmd   || cmdif_wr_clt   || tm_gen_cmd.cc || cmd_server.cc
+|rowspan="2"| tm_gen     || cmd       || tm_gen_cmd   || cmdif_wr_clt   || tm_gen_cmd || cmd_server.cc
 |-
 |                           data/''name'' || TM_data_rcvr || TM_data_sndr || tm_server.cc || tm_data_sndr
 |-
