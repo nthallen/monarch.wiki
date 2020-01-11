@@ -10,7 +10,7 @@
 |-
 |rowspan="2"| tm_gen     || cmd       || tm_gen_cmd   || cmdif_wr_clt   || tm_gen_cmd.cc || cmd_server.cc
 |-
-|                           data/''name'' || TM_data_rcvr || TM_data_sndr || tm_server.cc || tm_data_sndr.cc
+|                           data/''name'' || TM_data_rcvr || TM_data_sndr || tm_server.cc || tm_data_sndr
 |-
 |rowspan="4"| tm_bfr     || input     || bfr_input_client || rdr          ||rowspan="4"| bfr.cc
 ||rowspan="4"| tm_client.cc
