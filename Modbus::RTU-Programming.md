@@ -22,5 +22,6 @@ and the appropriate Modbus::RTU request that will be required to access them.
 There are generally two basic types of requests in a device driver:
 * Regular polling to report the state of the device
 * Asynchronous command requests
-Then `enqueue_requests()` method of the `modbus_device` subclass is used to
+
+The `enqueue_requests()` method of the `modbus_device` subclass is used to
 define the first set of requests.
