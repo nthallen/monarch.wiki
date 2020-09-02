@@ -23,6 +23,6 @@
 |-
 | parent                 ||      -    || tbd   || tbd    || parent.cc      || dasctl.cc
 |-
-| dasctl                 ||      -    || tbd   || tbd    || dasctl.cc      || dasctl.cc
+| monarchctl             ||      -    || tbd   || tbd    || monarchctl.cc  || monarchctl.cc
 |-
 |}
