@@ -1,4 +1,4 @@
-# Required setup for running under le-das
+# Required setup for running under Monarch
 ## Cygwin
 * Create /var/run/monarch
 * Make sure you have flight defined in both /etc/passwd and /etc/group
