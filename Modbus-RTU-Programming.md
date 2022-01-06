@@ -1,7 +1,7 @@
 # Creating a Driver for `Modbus::RTU` Devices
 First off, consider taking a look at these working example(s).
 * [SCoPEx Propeller Motor Controller](https://github.com/nthallen/KK-SCoPEx/tree/master/PropMtr)
-* DCOTSS POPS Ali Cat Mass Flow Controller
+* [Alicat Mass Flow Controller](https://github.com/nthallen/monarch/tree/master/drivers/alicat)
 
 ## Basic Structure
 As with most device drivers, a `Modbus::RTU` based driver usually will support
