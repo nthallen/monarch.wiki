@@ -13,11 +13,11 @@
 |                           data/''name'' || TM_data_rcvr || TM_data_sndr || tm_server.cc || tm_data_sndr
 |-
 |rowspan="4"| tm_bfr     || input     || bfr_input_client || rdr          ||rowspan="4"| bfr.cc
-||rowspan="4"| tm_client.cc
+||rowspan="2"| tm_gen_bfr.cc
 |-
 |                        || input-nb  || bfr_input_client || col
 |-
-|                           optimized || bfr_output_client ||rowspan="2"| bfr_client 
+|                           optimized || bfr_output_client ||rowspan="2"| bfr_client ||rowspan="2"|tm_client.cc
 |-
 |                           fast      || bfr_output_client
 |-
