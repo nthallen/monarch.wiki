@@ -25,4 +25,5 @@
 |-
 | monarchctl             ||      -    || tbd   || tbd    || monarchctl.cc  || monarchctl.cc
 |-
+| dccc                   ||      -    || tbd   || tbd    || dccc.cc        || cmdgen
 |}
