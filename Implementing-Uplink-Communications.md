@@ -35,7 +35,14 @@ To complete the link, transmitting and receiving processes needed to be written.
 
 ## Create receiving application for the flight system
 
-The receiving process receives commands from the matching media and then forwards them to the `srvr` via a `Cmd_writer` (or ci_sendcmd() _et al._)
+The receiving process receives commands from the matching media and then forwards them to the `srvr` via a `Cmd_writer` (or ci_sendcmd() _et al._).
+
+This functionality can be combined with the downlink transmission with a little finagling.
+The downlink trasmitter will be a `tm_client` subclass, which means `main()` is implemented by TMC's `extmain.skel`.
+That leaves limited options for adding the necessary initializations for the uplink receiver. The solution that has worked so far is:
+* Define the `tm_client` subclass (_e.g._ `my_tm_client`) with overrides for `process_quit()` and `adopted()`.
+* Include `#define TM_CLIENT_CLASS my_tm_client` in header
+* Add uplink receiver initializations to `my_tm_client::adopted()`
 
 ## Customize doit definition
 
