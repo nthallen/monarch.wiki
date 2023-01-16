@@ -8,5 +8,5 @@ While it is possible to implement remote command and telemetry with a single GSE
 
 On the GSE, the doit script needs to access the communications relay instead of the flight computer. That comes down to changing the definition of Flight_Node. If you run doit out of a different directory, (_e.g._ `/home/<Exp>/SerIn`), you can create a new `Experiment.config` that reads the original and modifies it. Alternatively, the original can set Flight_Node to different values depending on the current directory.
 
-Both these methods have been implemented at different times on the [SCoPEx Instrument](https://github.com/nthallen/KK-SCoPEx/tree/master/TM).
+Both these methods have been implemented at different times on the [SCoPEx Instrument](https://github.com/nthallen/KK-SCoPEx/tree/master/TM). The necessary modifications are collected there in [`SerIn.agm`](https://github.com/nthallen/KK-SCoPEx/blob/master/TM/SerIn.agm).
 
