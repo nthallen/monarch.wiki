@@ -16,7 +16,7 @@ Defines an interface, same as any other server interface, to which any transmitt
 
 A transmitting command is any command that is derived from a non-terminal that starts with a carat (^).
 
-On [SCoPEx](https://github.com/nthallen/KK-SCoPEx/tree/master/TM), this is implemented as:
+On [ALPHA-SB](https://github.com/nthallen/ALPHA-SB/tree/master/TM), this is implemented as:
 
 ```
 &command
