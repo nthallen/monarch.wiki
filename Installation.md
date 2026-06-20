@@ -1,6 +1,6 @@
 # Installation
 
-Installation of Monarch is usually accompanied by installation of instrument-specific source code. Custom installation scripts can be generated to install both Monarch and the instrument source code using the `mkinstallers` tool. The generated scripts will be placed in the `setup` directory in the instrument's source tree.
+Installation of Monarch is usually accompanied by installation of instrument-specific source code. Custom installation scripts can be generated to install both Monarch and the instrument source code using the `mk_installers` tool. The generated scripts will be placed in the `setup` directory in the instrument's source tree.
 
 Two scripts are generated:
 * `cygwin-monarch-${INST}-install.ps1`
