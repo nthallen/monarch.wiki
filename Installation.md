@@ -25,3 +25,21 @@ This is common to all installations:
   * As of now, does not attempt to actually build the instrument code
 * If `setup/getrun.ini` exists, updates the `getrun` configuration under `~/.monarch`
 * If MATLAB is installed, invokes it to set the PATH for engineering scripts and the location of data
+
+# Configuration files
+There are three configuration files that can be created in the `src/setup`  directory:
+## setup.cfg
+`setup.cfg` provides input to `mk_installers` to identify operating system packages that are required beyond those already specified by Monarch. Currently, only settings are:
+  - `exp_cygwin_pkgs = pkg1,pkg2`
+    - comma-delimited list of cygwin packages to be installed when running on Windows
+  - `exp_debian_pkgs = pkg1 pkg2`
+    - space-delimited list of debian packages to be installed on Debian-based Linux distributions, including Ubuntu and Raspian.
+
+This approach can be expanded to include other distributions and operating systems as needed.
+
+`mk_installers` must be run after creating or updating setup.cfg in order to include the experiment-specific package lists in the setup scripts.
+
+## ssh_config_insert
+
+## getrun.ini
+
